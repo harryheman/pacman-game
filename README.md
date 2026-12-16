@@ -1,5 +1,9 @@
 # Pacman - a neon arcade
 
+![Screenshot](./public/screenshot.png)
+
+[▶ Play on Netlify](https://pacman-game-web.netlify.app/)
+
 Classic Pacman with a neon look: a maze, dots, power pellets and four ghosts with
 different personalities. The game runs entirely in the browser.
 
